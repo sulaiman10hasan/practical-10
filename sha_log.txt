@@ -1,0 +1,2 @@
+vendorA -> 34e8b7a
+vendorB -> 34e8b7a (reverted)
